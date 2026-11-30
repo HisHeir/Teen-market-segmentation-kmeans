@@ -38,7 +38,7 @@ needed; the analysis uses base R only.
    git clone https://github.com/<your-username>/teen-market-segmentation-kmeans.git
    cd teen-market-segmentation-kmeans
    ```
-2. Download `snsdata.csv` and place it in `data/` (see [data/README.md](data/README.md)).
+2. Download `snsdata.csv` in `data/` (see [data/README.md](data/README.md)).
 3. Run the script from the project root:
    ```r
    source("R/kmeans_teen_segments.R")
@@ -62,8 +62,3 @@ needed; the analysis uses base R only.
 - Use `nstart` in `kmeans()` to reduce sensitivity to random initialization
 - Visualize cluster centers as a heatmap or with PCA
 
-## Acknowledgements
-
-This analysis is adapted from Chapter 9 of *Machine Learning with R* by
-Brett Lantz (Packt Publishing). The dataset comes from the book's companion
-materials.
